@@ -30,7 +30,7 @@ The résumé metrics above are self-reported results from project records. The B
 
 ## Education
 
-- **Xidian University, Hangzhou Research Institute** — M.Sc. in Optical Engineering, 2026–2029
+- **Xidian University, Hangzhou Research Institute** — M.Sc. in Optoelectronic Information Engineering, 2026–2029
 - **Liaoning Technical University** — B.Eng. in Software Engineering, 2022–2026 · Rank 1 / 509
 
 ---
